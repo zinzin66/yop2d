@@ -44,6 +44,12 @@
 
 Yop2D is built by **one independent developer** who ships updates often and answers users on Discord and Telegram. Many features come straight from user requests, so you can help decide what comes next. Today Yop2D makes **2D games** that run as Android apps or, from version 1300, as web games in a browser; the engine is free, and its source code is closed.
 
+## YopD, the new engine of Yop2D (in testing)
+
+**YopD** is the new engine of Yop2D, by the same developer: the same idea (making games on a tablet or phone by connecting nodes, without programming) on a brand-new core written in C++, with **2D and 3D** in the same tool, visual novels built like a comic book on a story map, animated portraits and optional Lua scripts. YopD is **in testing** with a group of testers and is not on Google Play yet; little by little it will replace the current Yop2D, and projects made with Yop2D can be imported. Today, the app to install is still Yop2D.
+
+👉 [Discover YopD and its help pages](https://zinzin66.github.io/Yop2d-web/yopd/en/) · follow it or become a tester on [Discord](https://discord.gg/nHqCcqHZNQ).
+
 ## Get it and keep it up to date
 
 Yop2D is on **[Google Play](https://play.google.com/store/apps/details?id=com.ludexa.moteur)**, which also keeps it up to date. You can also get it on [itch.io](https://yop2d-dev.itch.io/yop2d-no-code-game-engine). Versions installed outside Google Play check the [Releases](https://github.com/zinzin66/yop2d/releases/latest) of this repository for updates.
