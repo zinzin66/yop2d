@@ -46,9 +46,9 @@ Yop2D is built by **one independent developer** who ships updates often and answ
 
 ## YopD, the new engine of Yop2D (in testing)
 
-**YopD** is the new engine of Yop2D, by the same developer: the same idea (making games on a tablet or phone by connecting nodes, without programming) on a brand-new core written in C++, with **2D and 3D** in the same tool, visual novels built like a comic book on a story map, animated portraits and optional Lua scripts. YopD is **in testing** with a group of testers and is not on Google Play yet; little by little it will replace the current Yop2D, and projects made with Yop2D can be imported. Today, the app to install is still Yop2D.
+**YopD** is the new engine of Yop2D, by the same developer: the same idea (making games on a tablet or phone by connecting nodes, without programming) on a brand-new core written in C++, with **2D and 3D** in the same tool, visual novels built like a comic book on a story map, animated portraits and optional Lua scripts. YopD is **in testing** with a group of testers and is not on Google Play yet; it is the future replacement for Yop2D. In the meantime, Yop2D stays available on Google Play and keeps working. They are two separate apps: a project made with one does not open in the other.
 
-👉 [Discover YopD and its help pages](https://zinzin66.github.io/Yop2d-web/yopd/en/) · follow it or become a tester on [Discord](https://discord.gg/nHqCcqHZNQ).
+👉 [Discover YopD and its help pages](https://zinzin66.github.io/Yop2d-web/yopd/en/) · [download the test build](https://zinzin66.github.io/Yop2d-web/yopd/en/#essai) (Android and Windows) · talk about it on [Discord](https://discord.gg/nHqCcqHZNQ).
 
 ## Get it and keep it up to date
 
@@ -75,6 +75,8 @@ Found a bug or have an idea? Come and talk about it on [Discord](https://discord
 - Annuler / refaire, enregistrement automatique, éditeurs de tuiles, d'animations, de musique et de bruitages, physique réaliste, lumières, jeux de dialogue (visual novel), plus de 60 modèles, plus de 30 exemples, guides pas à pas.
 - Interface, aide et guides en 9 langues.
 - Un seul développeur indépendant, qui met le moteur à jour très souvent. 2D seulement pour l'instant.
+
+**YopD est le futur remplaçant de Yop2D.** Il est encore en test. En attendant, Yop2D reste disponible sur Google Play et continue de fonctionner. Ce sont deux applications séparées : un projet fait avec l'une ne s'ouvre pas dans l'autre. [Découvrir YopD](https://zinzin66.github.io/Yop2d-web/yopd/)
 
 **[▶️ Obtenir Yop2D sur Google Play](https://play.google.com/store/apps/details?id=com.ludexa.moteur)** · **[Site officiel (aide, guides, FAQ)](https://zinzin66.github.io/Yop2d-web/fr/)** · **[Discord](https://discord.gg/nHqCcqHZNQ)**
 
