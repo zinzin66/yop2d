@@ -44,11 +44,11 @@
 
 Yop2D is built by **one independent developer** who ships updates often and answers users on Discord and Telegram. Many features come straight from user requests, so you can help decide what comes next. Today Yop2D makes **2D games** that run as Android apps or, from version 1300, as web games in a browser; the engine is free, and its source code is closed.
 
-## YopD, the new engine of Yop2D (in testing)
+## YopNext, the successor to Yop2D (in testing)
 
-**YopD** is the new engine of Yop2D, by the same developer: the same idea (making games on a tablet or phone by connecting nodes, without programming) on a brand-new core written in C++, with **2D and 3D** in the same tool, visual novels built like a comic book on a story map, animated portraits and optional Lua scripts. YopD is **in testing** with a group of testers and is not on Google Play yet; it is the future replacement for Yop2D. In the meantime, Yop2D stays available on Google Play and keeps working. They are two separate apps: a project made with one does not open in the other.
+**YopNext** (called YopD until December 2026) is the successor to Yop2D, by the same developer: the same idea (making games on a tablet or phone by connecting nodes, without programming) on a brand-new core written in C++, with **2D and 3D** in the same tool, for Android and Windows, visual novels built like a comic book on a story map, animated portraits and optional Lua scripts. YopNext is **in testing** with a group of testers and is not on Google Play yet. In the meantime, Yop2D stays available on Google Play and keeps working. They are two separate apps: a project made with one does not open in the other.
 
-👉 [Discover YopD and its help pages](https://zinzin66.github.io/Yop2d-web/yopd/en/) · [download the test build](https://zinzin66.github.io/Yop2d-web/yopd/en/#essai) (Android and Windows) · talk about it on [Discord](https://discord.gg/nHqCcqHZNQ).
+👉 [Discover YopNext and its help pages](https://yopnext.github.io/) · [download the test build](https://yopnext.github.io/#essai) (Android and Windows) · talk about it on [Discord](https://discord.gg/nHqCcqHZNQ).
 
 ## Get it and keep it up to date
 
@@ -76,7 +76,7 @@ Found a bug or have an idea? Come and talk about it on [Discord](https://discord
 - Interface, aide et guides en 9 langues.
 - Un seul développeur indépendant, qui met le moteur à jour très souvent. 2D seulement pour l'instant.
 
-**YopD est le futur remplaçant de Yop2D.** Il est encore en test. En attendant, Yop2D reste disponible sur Google Play et continue de fonctionner. Ce sont deux applications séparées : un projet fait avec l'une ne s'ouvre pas dans l'autre. [Découvrir YopD](https://zinzin66.github.io/Yop2d-web/yopd/)
+**YopNext est le successeur de Yop2D** (il s'appelait YopD jusqu'en décembre 2026). Il est encore en test. En attendant, Yop2D reste disponible sur Google Play et continue de fonctionner. Ce sont deux applications séparées : un projet fait avec l'une ne s'ouvre pas dans l'autre. [Découvrir YopNext](https://yopnext.github.io/fr/)
 
 **[▶️ Obtenir Yop2D sur Google Play](https://play.google.com/store/apps/details?id=com.ludexa.moteur)** · **[Site officiel (aide, guides, FAQ)](https://zinzin66.github.io/Yop2d-web/fr/)** · **[Discord](https://discord.gg/nHqCcqHZNQ)**
 
